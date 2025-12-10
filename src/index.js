@@ -4,7 +4,7 @@ import autenticacion, {verificarUsuario} from "./modulos/autenticacion.js"
 import cors from "cors"
 import cookieParser from "cookie-parser"
 const app = express()
-const puerto = process.env.DB_PORT || 3000
+const puerto = process.env.PORT || 3000
 
 app.use(express.json())
 
