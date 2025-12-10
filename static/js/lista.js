@@ -5,7 +5,7 @@ async function verAlumno(id) {
     let contenedor = document.createElement('div')
     contenedor.id = "studentModal"
 
-    const respuesta = await fetch(`http://localhost:3000/alumnos/${id}`, {
+    const respuesta = await fetch(`alumnos/${id}`, {
         method: 'GET',
         headers: {
             'Content-Type': 'application/json'
@@ -78,7 +78,7 @@ formularioBusqueda.addEventListener('submit', async (e) => {
         alumno.apellido = apellido
     }
 
-    const respuesta = await fetch('http://localhost:3000/alumnos/buscarNombre', {
+    const respuesta = await fetch('alumnos/buscarNombre', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -109,7 +109,7 @@ formularioBusqueda.addEventListener('submit', async (e) => {
 
 document.addEventListener("DOMContentLoaded", async () => {
     try {
-        const data = await fetch("http://localhost:3000/usuarios/autenticar", {
+        const data = await fetch("usuarios/autenticar", {
             method: 'POST',
             headers: {
                 "Content-Type": "application/json"

@@ -3,10 +3,10 @@ import mysql from 'mysql2/promise';
 configDotenv()
 
 const pool = mysql.createPool({
-  host: process.env.DB_HOST || 'localhost',       
-  user: process.env.DB_USER || 'root',            
-  password: process.env.DB_PASSWORD || '',            
-  database: process.env.DB_NAME || 'escuela2',     
+  host: process.env.MYSQL_ADDON_HOST || 'localhost',       
+  user: process.env.MYSQL_ADDON_USER || 'root',            
+  password: process.env.MYSQL_ADDON_PASSWORD || '',            
+  database: process.env.MYSQL_ADDON_DB || 'escuela2',     
   connectionLimit: 5    
 });
 

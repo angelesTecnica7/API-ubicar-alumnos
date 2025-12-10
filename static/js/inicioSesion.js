@@ -12,7 +12,7 @@ formLogin.addEventListener("submit", async (e) => {
     }
 
     try {
-        const data = await fetch("http://localhost:3000/usuarios/iniciarSesion", {
+        const data = await fetch("usuarios/iniciarSesion", {
             method: 'POST',
             headers: {
                 "Content-Type": "application/json"

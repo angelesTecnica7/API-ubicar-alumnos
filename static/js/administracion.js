@@ -4,7 +4,7 @@ async function verAlumno(id) {
     let contenedor = document.createElement('div')
     contenedor.id = "studentModal"
 
-    const respuesta = await fetch(`http://localhost:3000/alumnos/${id}`, {
+    const respuesta = await fetch(`alumnos/${id}`, {
         method: 'GET',
         headers: {
             'Content-Type': 'application/json'
@@ -64,7 +64,7 @@ async function editarAlumno(id) {
     const contenedor = document.createElement('div')
     contenedor.id = "studentModal"
 
-    let respuesta = await fetch(`http://localhost:3000/alumnos/${id}`, {
+    let respuesta = await fetch(`alumnos/${id}`, {
         method: 'GET',
         headers: {
             'Content-Type': 'application/json'
@@ -74,7 +74,7 @@ async function editarAlumno(id) {
 
     let alumno = await respuesta.json()
 
-    respuesta = await fetch(`http://localhost:3000/cursos`, {
+    respuesta = await fetch(`cursos`, {
         method: 'GET',
         headers: {
             'Content-Type': 'application/json'
@@ -152,7 +152,7 @@ async function editarAlumno(id) {
         delete alumno.nombre_especialidad
 
         try {
-            const respuestaEdit = await fetch(`http://localhost:3000/alumnos/${id}`, {
+            const respuestaEdit = await fetch(`alumnos/${id}`, {
                 method: 'PUT',
                 headers: {
                     'Content-Type': 'application/json'
@@ -181,7 +181,7 @@ async function editarAlumno(id) {
 
 async function eliminarAlumno(id) {
     console.log(id)
-    const respuesta = await fetch(`http://localhost:3000/alumnos/${id}`, {
+    const respuesta = await fetch(`alumnos/${id}`, {
         method: 'DELETE',
         headers: {
             'Content-Type': 'application/json'
@@ -193,7 +193,7 @@ async function eliminarAlumno(id) {
 }
 
 async function crearAlumno() {
-    const respuesta = await fetch(`http://localhost:3000/cursos`, {
+    const respuesta = await fetch(`cursos`, {
         method: 'GET',
         headers: {
             'Content-Type': 'application/json'
@@ -267,7 +267,7 @@ async function crearAlumno() {
         }
 
         try {
-            const respuestaEdit = await fetch(`http://localhost:3000/alumnos/`, {
+            const respuestaEdit = await fetch(`alumnos/`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -298,7 +298,7 @@ async function renderizarLista(nombre, apellido) {
     listaResultados.innerHTML = ""
 
     try {
-        const respuesta = await fetch('http://localhost:3000/alumnos/', {
+        const respuesta = await fetch('alumnos/', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json'
@@ -347,7 +347,7 @@ function confirmarAccion(id) {
 
 document.addEventListener("DOMContentLoaded", async () => {
     try {
-        const data = await fetch("http://localhost:3000/usuarios/autenticar", {
+        const data = await fetch("usuarios/autenticar", {
             method: 'POST',
             headers: {
                 "Content-Type": "application/json"
