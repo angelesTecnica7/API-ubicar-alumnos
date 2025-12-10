@@ -1,0 +1,320 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-bottom: 2px solid #ccc;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-nav {
+    width: 60px;
+    height: auto;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-btn:hover {
+    color: #0d47a1;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.logo {
+    width: 90px;
+    height: auto;
+    margin-top: 25vmin;
+
+}
+
+.main-container {
+    width: 100%;
+    max-width: 460px; 
+    text-align: center;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #0d47a1; 
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+#formularioBusqueda {
+    display: flex;
+    gap: 10px; 
+    margin-bottom: 40px;
+}
+
+#formularioBusqueda input[type="text"] {
+    flex-grow: 1; 
+    padding: 12px 15px;
+    border: 1px solid #ced4da; 
+    border-radius: 8px;
+    font-size: 16px;
+    color: #555;
+}
+
+#formularioBusqueda input[type="text"]::placeholder {
+    color: #999;
+}
+
+#formularioBusqueda input[type="text"]:focus {
+    outline: none;
+    border-color: #0d47a1; 
+}
+
+#formularioBusqueda button {
+    padding: 12px 20px;
+    background-color: #0d47a1; 
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#formularioBusqueda button:hover {
+    background-color: #0a3a82; 
+}
+
+#listaResultados {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.student-card {
+    background-color: #ffffff;
+    border: 2px solid #ffca28; 
+    border-radius: 12px;
+    padding: 15px;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.student-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.student-info {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+}
+
+#studentModal {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-backdrop {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); 
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 350px; 
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    color: #0d47a1; 
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px 5px; 
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.data-label {
+    font-weight: 400;
+    color: #333;
+    font-size: 14px;
+}
+
+.data-value {
+    font-weight: 600;
+    color: #0d47a1; 
+    font-size: 14px;
+}
+
+.observations-section {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    text-align: left;
+}
+
+.data-value-obs {
+    margin-top: 5px;
+    font-weight: 600;
+    color: #0d47a1; 
+    font-size: 14px;
+}
+
+.btn-logout {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* MEDIA QUERIES PARA RESPONSIVE */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .main-container {
+        max-width: 100%;
+    }
+
+    .logo {
+        width: 80px;
+        margin-bottom: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    #formularioBusqueda {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    #formularioBusqueda input[type="text"] {
+        flex: 1 1 100%;
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    #formularioBusqueda button {
+        flex: 1 1 100%;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    .student-card {
+        padding: 12px;
+    }
+
+    .student-name {
+        font-size: 16px;
+    }
+
+    .student-info {
+        font-size: 13px;
+        flex-wrap: wrap;
+    }
+
+    .modal-content {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .modal-header {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .data-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .data-label,
+    .data-value,
+    .data-value-obs {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        padding: 18px;
+    }
+
+    #formularioBusqueda {
+        flex-wrap: wrap;
+    }
+
+    #formularioBusqueda button {
+        flex: 1 1 100%;
+    }
+}
